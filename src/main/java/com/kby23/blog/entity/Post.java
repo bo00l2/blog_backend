@@ -1,12 +1,16 @@
 package com.kby23.blog.entity;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
 @Entity
 @Getter
 @NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Post {
 
     @Id
@@ -22,6 +26,7 @@ public class Post {
 
     // 게시글 본문 (길 수 있으므로 LOB)
     @Lob
+    @Column(nullable = false)
     private String content;
 
     private boolean commentEnabled = true;
