@@ -27,7 +27,7 @@ public class CommentService {
                 .orElseThrow(() -> new IllegalArgumentException("게시글 없음"));
 
         // 댓글 비활성화 체크
-        if (!post.isCommentEnabled()) {
+        if (!post.getCommentEnabled()) {
             throw new IllegalStateException("댓글이 비활성화된 게시글");
         }
 

@@ -29,5 +29,17 @@ public class Post {
     @Column(nullable = false)
     private String content;
 
-    private boolean commentEnabled = true;
+    private Boolean commentEnabled = true;
+
+    public void update(String title, String content, Boolean commentEnabled) {
+        if (title != null) {
+            this.title = title;
+        }
+        if (content != null) {
+            this.content = content;
+        }
+        if (commentEnabled != null) {
+            this.commentEnabled = commentEnabled;
+        }
+    }
 }

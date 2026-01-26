@@ -18,6 +18,14 @@ public class CustomUserDetails implements UserDetails {
         this.user = user;
     }
 
+    public Long getId(){
+        return user.getId();
+    }
+
+    public String getNickname(){
+        return user.getNickname();
+    }
+
     // 권한 (지금은 단일 USER 권한)
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
